@@ -1,0 +1,1 @@
+Wgraj do katalogu głównego repozytorium: Football3D.jsx, main.jsx, style.css, package.json. Nie usuwaj public ani zapisów gry. Po wdrożeniu sprawdź w przeglądarce na telefonie animację, stroje, korki i piłki. Wymaga WebGL i instalacji pakietu three. To prototyp proceduralnej postaci 3D, nie fotorealistyczny model chłopca.
